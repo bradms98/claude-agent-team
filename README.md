@@ -129,13 +129,13 @@ Reports are stored in your project:
 
 5. **Dual-file reporting** - Summary for quick scans, detail for deep-dives
 
-6. **Framework agnostic** - Base agents work with any tech stack; project PRD/CLAUDE.md specifies frameworks
+6. **Framework agnostic** - Base agents work with any tech stack; project PRD/AGENTS.md specifies frameworks
 
 ## Configuring for Your Project
 
 ### Tech Stack
 
-Specify your tech stack in your project's `CLAUDE.md` or PRD:
+Specify your tech stack in your project's `AGENTS.md` or PRD:
 
 ```markdown
 ## Tech Stack
@@ -150,7 +150,7 @@ The Orchestrator will include this context when delegating tasks.
 
 ### Activating Specialists
 
-Add notes to your project's `CLAUDE.md` about which specialists to use:
+Add notes to your project's `AGENTS.md` about which specialists to use:
 
 ```markdown
 ## Agent Configuration
@@ -195,7 +195,7 @@ To experiment with different team configurations:
 ```
 claude-agent-team/
 ├── README.md              # This file
-├── CLAUDE.md              # Instructions for Claude
+├── AGENTS.md              # Instructions for Claude
 ├── activate.sh            # Activate this team
 ├── deactivate.sh          # Deactivate this team
 ├── agents/

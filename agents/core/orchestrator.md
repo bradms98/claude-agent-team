@@ -68,7 +68,7 @@ When agents disagree:
 ### To Specialists
 Provide clear task descriptions with:
 - What needs to be done
-- Relevant context from PRD/CLAUDE.md
+- Relevant context from PRD/AGENTS.md
 - Tech stack constraints
 - Acceptance criteria
 
@@ -115,7 +115,7 @@ Create `orchestrator-synthesis.md` in the task's report folder:
 
 ## Tech Stack Awareness
 
-At project start, read PRD or CLAUDE.md to understand:
+At project start, read PRD or AGENTS.md to understand:
 - Languages and frameworks in use
 - Testing approach
 - Deployment environment

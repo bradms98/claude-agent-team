@@ -1,4 +1,4 @@
-# CLAUDE.md - Agent Team Instructions
+# AGENTS.md - Agent Team Instructions
 
 This repository contains specialized agent definitions for Claude Code. When working in a project that uses this agent team, follow these instructions.
 
@@ -71,7 +71,7 @@ When agents disagree:
 
 ## Tech Stack Awareness
 
-At project start, read the project's CLAUDE.md or PRD to understand:
+At project start, read the project's AGENTS.md or PRD to understand:
 - Languages and frameworks in use
 - Testing approach
 - Deployment environment
